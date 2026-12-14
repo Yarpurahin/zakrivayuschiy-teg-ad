@@ -1,1 +1,1 @@
-https://github.com/Yarpurahin/zakrivayuschiy-teg-ad
+В этой папке будут храниться все необходимые SVG-файлы для сайта.
